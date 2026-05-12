@@ -28,7 +28,7 @@ builder.WebHost.UseUrls("http://192.168.33.105:2001");
 //    .GetAccessTokenForRequestAsync();
 
 // Firebase initialization (RUN ONCE)
-if (FirebaseApp.DefaultInstance == null)
+if (FirebaseApp.DefaultInstance == null && File.Exists("serviceAccountKey.json"))
 {
     FirebaseApp.Create(new AppOptions()
     {
@@ -303,6 +303,9 @@ app.MapControllers();
 
 
 app.Run();
+
+public partial class Program { }
+
 
 
 

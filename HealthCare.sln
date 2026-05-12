@@ -5,6 +5,8 @@ VisualStudioVersion = 25.0.1706.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HealthCare", "HealthCare\HealthCare.csproj", "{D13504B4-DFBC-4B0E-9672-EDC1F6170B6C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HealthCare.Tests", "HealthCare.Tests\HealthCare.Tests.csproj", "{06DEA84E-1F41-44EE-9856-ADFE561A606B}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{D13504B4-DFBC-4B0E-9672-EDC1F6170B6C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D13504B4-DFBC-4B0E-9672-EDC1F6170B6C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D13504B4-DFBC-4B0E-9672-EDC1F6170B6C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{06DEA84E-1F41-44EE-9856-ADFE561A606B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{06DEA84E-1F41-44EE-9856-ADFE561A606B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{06DEA84E-1F41-44EE-9856-ADFE561A606B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{06DEA84E-1F41-44EE-9856-ADFE561A606B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
