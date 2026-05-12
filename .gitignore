@@ -29,3 +29,12 @@ publish/
 # Test Results
 TestResults/
 coverage/
+
+# Firebase / Google credentials *.json *.json HealthCare/*.json ``` 3.  **Commit the "Removal":** serviceAccountKey.json ```bash
+firebase-adminsdk*.json
+    git add . git commit -m "remove secrets and update gitignore" ``` 4.  **Push again:**
+
+```bash
+    git push -u origin main ``` --- ### Which one should you choose? * Choose **Option 1** if you are in a rush and the project is strictly private. * Choose **Option 2** if this project might 
+ever become public or if you want to follow professional security standards.
+Did you want to keep those JSON files on GitHub, or was it an accident that they were included?
