@@ -1,0 +1,31 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Environment
+.env
+
+# Logs
+*.log
+
+# Publish
+publish/
+
+# NuGet
+*.nupkg
+
+# Test Results
+TestResults/
+coverage/
