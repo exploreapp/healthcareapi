@@ -119,7 +119,7 @@ namespace HealthCare.Controllers
         }
 
 
-
+        // doctor login
         [HttpPost("doctor_login")]
         public async Task<IActionResult> DoctorLoginAsync([FromBody] LoginRequest request)
         {
@@ -1149,8 +1149,6 @@ namespace HealthCare.Controllers
 
             return Ok(new { message = "Review edit successfully", status = true, code = 550 });
            
-          
-
          
         }
 
